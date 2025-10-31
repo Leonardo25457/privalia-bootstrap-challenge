@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privalia • Cotizador</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body>
+    <header class="border-bottom sticky-top">
+      <div class="container container-fixed">
+        <div class="d-flex align-items-center justify-content-between py-1">
+          <a
+            href="index.html"
+            class="d-inline-flex align-items-center bg-light px-3 py-1 rounded-1 text-decoration-none"
+            style="box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.03)"
+          >
+            <img
+              src="assets/img/logo-privalia.png"
+              alt="privalia"
+              style="height: 26px; display: block"
+            />
+          </a>
+
+          <div class="d-flex align-items-center gap-3">
+            <a
+              href="tel:8778178513"
+              class="d-inline-flex align-items-center text-reset text-decoration-none"
+            >
+              <img
+                src="assets/img/icon-phone.svg"
+                alt=""
+                class="me-2"
+                style="width: 18px; height: 18px"
+              />
+              <span class="lh-1">
+                <span class="d-inline d-md-none small">Teléfono</span>
+                <span
+                  class="d-none d-md-block text-muted"
+                  style="font-size: 12px"
+                  >Teléfonos:</span
+                >
+                <strong
+                  class="d-none d-md-block fw-semibold"
+                  style="font-size: 13.5px"
+                  >877-817-8513</strong
+                >
+              </span>
+            </a>
+
+            <div class="vr header-divider"></div>
+
+            <span class="d-inline-flex align-items-center">
+              <img
+                src="assets/img/globe-1.png"
+                alt=""
+                class="me-2"
+                style="width: 18px; height: 18px"
+              />
+              <span class="small d-inline d-md-none">Es</span>
+              <span class="small d-none d-md-inline text-muted">Español</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container-fixed main-wrap">
+      <div class="row g-4 g-lg-5 align-items-start results-row">
+        <div class="col-12 col-lg-5 order-1 order-lg-1 right-column">
+          <div
+            class="d-flex align-items-center justify-content-between mb-2 meta-bar"
+          >
+            <div class="d-flex align-items-center gap-2">
+              <span class="meta-pill d-inline-flex align-items-center px-2">
+                <img
+                  src="/assets/img/Frame 627912.png"
+                  alt=""
+                  class="meta-icon"
+                />
+              </span>
+              <span class="meta-pill d-inline-flex align-items-center px-2">
+                <img
+                  src="/assets/img/Frame 627913.png"
+                  alt=""
+                  class="meta-icon"
+                />
+              </span>
+            </div>
+
+            <a
+              href="#"
+              id="btnStartOver"
+              class="start-over d-inline-flex align-items-center gap-2 text-dark text-decoration-none"
+            >
+              <img
+                src="/assets/img/arrows-circle.png"
+                alt=""
+                class="start-over__icon"
+              />
+              <span class="fw-bold">Start Over</span>
+            </a>
+          </div>
+
+          <div class="card shadow-sm border-1 toolbar-card mb-3">
+            <div
+              class="card-body py-2 px-3 d-flex align-items-center justify-content-between"
+            >
+              <div class="d-inline-flex align-items-center gap-2 text-dark">
+                <img
+                  src="/assets/img/icon-question.svg"
+                  alt=""
+                  class="tb-icon tb-icon--q"
+                />
+                <strong>Select Coverage</strong>
+              </div>
+
+              <div class="dropdown">
+                <button
+                  class="btn btn-link fw-bold text-dark dropdown-toggle p-0 d-inline-flex align-items-center tb-dd"
+                  data-bs-toggle="dropdown"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <img
+                    src="/assets/img/icon-shield.svg"
+                    alt=""
+                    class="tb-icon me-2"
+                  />
+                  <span class="tb-dd-label">State Minimum</span>
+                  <img
+                    src="/assets/img/icon-arrow-down.svg"
+                    alt=""
+                    class="tb-caret ms-1"
+                  />
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item active" href="#">State Minimum</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">Full Coverage</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="card rates-card rates-card--blue border-2 mb-4">
+            <div class="row justify-content-around mt-4 mb-3">
+              <div class="col-5">
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <div class="rf-logo-box" aria-label="privalia"></div>
+                  <p class="rf-copy mb-0">
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting;
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-5">
+                <div class="rf-right">
+                  <button type="button" class="rf-swr">Speak with Rep</button>
+                  <div class="rf-caption">Average in your state*</div>
+                  <div class="rf-price">$129–386 <small>/ mo</small></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rates-sep"></div>
+
+            <div class="row justify-content-around mt-4 mb-3">
+              <div class="col-5">
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <div class="rf-logo-box" aria-label="privalia"></div>
+                  <a href="#" class="see-plan see-plan--check"
+                    >See Plan Details</a
+                  >
+                </div>
+              </div>
+
+              <div class="col-5">
+                <div class="rf-right">
+                  <button type="button" class="rf-swr2">Buy Online</button>
+                  <div class="rf-price">$144.33 <small>/ mo</small></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rates-sep my-0"></div>
+
+            <div class="text-center py-3">
+              <a
+                href="#"
+                class="fw-bold text-decoration-underline d-inline-flex align-items-center gap-2 link-more-rates"
+                style="color: #000000"
+              >
+                Click to view more rates
+                <img
+                  src="/assets/img/icon-more.svg"
+                  alt="More"
+                  class="icon-more"
+                />
+              </a>
+            </div>
+          </div>
+
+          <div class="text-center fw-bold mb-3 compare-title">
+            Compare with Other Companies
+          </div>
+
+          <div class="card rates-card rates-card--blue2 border-2 mb-4">
+            <div class="row justify-content-around mt-3">
+              <div class="col-5 left-compare">
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <div class="rf-logo-box" aria-label="privalia"></div>
+                </div>
+              </div>
+
+              <div class="col-5">
+                <div class="rf-right">
+                  <button type="button" class="rf-swr2">View Rate</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="compare-sep"></div>
+
+            <div class="row justify-content-around">
+              <div class="col-5">
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <div class="rf-logo-box" aria-label="privalia"></div>
+                </div>
+              </div>
+
+              <div class="col-5">
+                <div class="rf-right">
+                  <button type="button" class="rf-swr2">View Rate</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="compare-sep2"></div>
+
+            <div class="text-center py-3">
+              <a
+                href="#"
+                class="fw-bold text-decoration-underline d-inline-flex align-items-center gap-2 link-more-rates"
+              >
+                Click to view more rates
+                <img
+                  src="/assets/img/icon-more.svg"
+                  alt="More"
+                  class="icon-more"
+                />
+              </a>
+            </div>
+          </div>
+
+          <form id="quoteForm" class="mock-form needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-6 col-md-6 mb-3">
+                <div class="coolinput">
+                  <label class="text">First Name</label>
+                  <input
+                    type="text"
+                    class="input form-control"
+                    id="firstName"
+                    placeholder="Jhon"
+                    required
+                  />
+                  <span class="check">✓</span>
+                  <div class="invalid-feedback">First name is required.</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-6">
+                <div class="coolinput">
+                  <label class="text">Last Name</label>
+                  <input
+                    type="text"
+                    class="input form-control"
+                    id="lastName"
+                    placeholder="Doe"
+                    required
+                  />
+                  <span class="check">✓</span>
+                  <div class="invalid-feedback">Last name is required.</div>
+                </div>
+              </div>
+              <div class="col-12 mb-3">
+                <div class="coolinput">
+                  <label class="text">Mobile Phone Number</label>
+                  <input
+                    type="tel"
+                    class="input form-control"
+                    id="phone"
+                    placeholder="987-654-4321"
+                    required
+                  />
+                  <span class="check">✓</span>
+                  <div class="invalid-feedback">Enter a valid phone.</div>
+                </div>
+              </div>
+              <div class="col-12 mb-3">
+                <div class="coolinput">
+                  <label class="text">Email Address</label>
+                  <input
+                    type="email"
+                    class="input form-control"
+                    id="email"
+                    placeholder="test@test.com"
+                    required
+                  />
+                  <span class="check">✓</span>
+                  <div class="invalid-feedback">Enter a valid email.</div>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <div class="results-paragraphs mt-3">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              ever since the 1500s, when an unknown printer took a galley of
+              type and scrambled it to make a type specimen book.
+            </p>
+            <p>
+              It has survived not only five centuries, but also the leap into
+              electronic typesetting, remaining essentially unchanged. It was
+              popularised in the 1960s with the release of Letraset sheets
+              containing Lorem Ipsum passages, and more recently with desktop
+              publishing software like Aldus PageMaker including versions of
+              Lorem Ipsum.
+            </p>
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              ever since the 1500s, when an unknown printer took a galley of
+              type and scrambled it to make a type specimen book.
+            </p>
+            <p>
+              It has survived not only five centuries, but also the leap into
+              electronic typesetting, remaining essentially unchanged. It was
+              popularised in the 1960s with the release of Letraset sheets
+              containing Lorem Ipsum passages, and more recently with desktop
+              publishing software like Aldus PageMaker including versions of
+              Lorem Ipsum.
+            </p>
+          </div>
+        </div>
+
+        <aside class="col-12 col-lg-4 order-2 order-lg-2 ms-lg-auto">
+          <div class="details-wrap">
+            <section
+              id="detailsContact"
+              class="detail-section"
+              data-collapsible
+            >
+              <button type="button" class="detail-header" aria-expanded="true">
+                <span class="dash"></span>
+                <span class="title">Your Contact Details</span>
+                <img
+                  src="/assets/img/icon-circle-check.svg"
+                  alt="ok"
+                  class="ok-ic"
+                />
+              </button>
+              <div class="detail-body">
+                <div>
+                  Jhon Doe
+                  <a href="#" class="edit-inline">
+                    <img
+                      src="/assets/img/icon-edit.svg"
+                      alt=""
+                      class="ic-edit"
+                    />
+                    Edit
+                  </a>
+                </div>
+                <div>10001</div>
+                <div>jdoe@user.com</div>
+              </div>
+            </section>
+
+            <section
+              id="detailsDrivers"
+              class="detail-section collapsed"
+              data-collapsible
+            >
+              <button type="button" class="detail-header" aria-expanded="false">
+                <span class="dash"></span>
+                <span class="title">Drivers</span>
+                <img
+                  src="/assets/img/icon-circle-check.svg"
+                  alt="ok"
+                  class="ok-ic"
+                />
+              </button>
+              <div class="detail-body">
+                <div>10001</div>
+                <div>jdoe@user.com</div>
+              </div>
+            </section>
+
+            <section
+              id="detailsVehicles"
+              class="detail-section collapsed"
+              data-collapsible
+            >
+              <button type="button" class="detail-header" aria-expanded="false">
+                <span class="dash"></span>
+                <span class="title">Vehicles</span>
+                <img
+                  src="/assets/img/icon-circle-check.svg"
+                  alt="ok"
+                  class="ok-ic"
+                />
+              </button>
+              <div class="detail-body">
+                <div>
+                  2017 Acura
+                  <a href="#" class="edit-inline">
+                    <img
+                      src="/assets/img/icon-edit.svg"
+                      alt=""
+                      class="ic-edit"
+                    />
+                    Edit
+                  </a>
+                </div>
+                <div>ILX DYNAMIC</div>
+              </div>
+            </section>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="bg-white site-footer border-top">
+      <div class="container container-fixed">
+        <div
+          class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between py-3 gap-2"
+        >
+          <div>
+            <p class="mb-1 small text-footer">
+              Lorem Ipsum is simply dummy text of the printing and
+              <strong>typesetting</strong> industry.
+            </p>
+
+            <ul class="list-inline list-pipe mb-0">
+              <li class="list-inline-item">
+                <a href="#" class="footer-link-strong">Privacy Policy</a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" class="footer-link-strong">Terms of Use</a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" class="footer-link-strong">Privacy Policy</a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" class="footer-link-strong"
+                  >Terms of Use Privacy Policy</a
+                >
+              </li>
+              <li class="list-inline-item">
+                <a href="#" class="footer-link-strong">Terms of Use</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ms-sm-3">
+            <img
+              src="assets/img/logo-footer.png"
+              alt="privalia"
+              class="img-fluid"
+              style="
+                height: 30px;
+                box-shadow: inset 0 0 0 1px rgba(255, 253, 253, 0.952);
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
